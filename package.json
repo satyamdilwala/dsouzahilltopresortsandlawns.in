@@ -1,0 +1,10 @@
+{
+  "name": "dsouza-hill-top-resorts",
+  "version": "1.0.0",
+  "description": "Official responsive SEO-ready website for D'Souza Hill Top Resorts and Lawns, Badlapur East",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED"
+}
