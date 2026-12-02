@@ -1,6 +1,6 @@
 # D'Souza Hill Top Resorts and Lawns — Website
 
-Responsive, SEO-friendly HTML/CSS/JavaScript website for **D'Souza Hill Top Resorts and Lawns**, located at Survey No. 25/1, Konhor-Indgaon Road, Badlapur East, Maharashtra – 421503.
+Responsive, SEO-friendly HTML/CSS/JavaScript website for **D'Souza Hill Top Resorts and Lawns**, located at Survey No. 25/1, Konhor-Indgaon Road, Badlapur West, Thane, Maharashtra – 421503.
 
 ## Quick Start (With Built-In Enquiry API)
 ```bash

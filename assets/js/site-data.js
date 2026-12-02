@@ -9,7 +9,7 @@
 window.RESORT_DATA = {
   banners: {
     heroImage: "assets/images/hero-resort.webp",
-    heroAlt: "D'Souza Hill Top Resorts and Lawns surrounded by green hills in Badlapur East with swimming pool and cottages"
+    heroAlt: "D'Souza Hill Top Resorts and Lawns surrounded by green hills in Badlapur West with swimming pool and cottages"
   },
 
   accommodation: [
@@ -18,7 +18,7 @@ window.RESORT_DATA = {
       title: "Log Hut Accommodation",
       badge: "Signature Resort Stay",
       description:
-        "Relax in comfortable log hut accommodation surrounded by a peaceful resort atmosphere. Ideal for couples, families, and guests seeking a refreshing hill-top retreat in Badlapur East.",
+        "Relax in comfortable log hut accommodation surrounded by a peaceful resort atmosphere. Ideal for couples, families, and guests seeking a refreshing hill-top retreat in Badlapur West.",
       facilitiesInfo:
         "Surrounded by natural greenery with access to resort recreational areas. Specific room amenities and inclusions are shared at the time of booking.",
       guestCapacity: "Admin configurable — Enquire for guest capacity",
@@ -38,7 +38,7 @@ window.RESORT_DATA = {
       guestCapacity: "Admin configurable — Enquire for guest capacity",
       price: "Admin configurable — Contact for current tariff",
       image: "assets/images/real-room-interior.webp",
-      alt: "Clean residential cottage room at D'Souza Hill Top Resorts and Lawns in Badlapur East",
+      alt: "Clean residential cottage room at D'Souza Hill Top Resorts and Lawns in Badlapur West",
       whatsappText: "Hello D'Souza Hill Top Resorts and Lawns, I would like to enquire about Residential Stay availability and rates."
     },
     {
@@ -77,7 +77,7 @@ window.RESORT_DATA = {
     {
       id: "haldi-functions",
       title: "Haldi Functions",
-      description: "An attractive outdoor venue for pre-wedding Haldi ceremonies and lively family gatherings in Badlapur East.",
+      description: "An attractive outdoor venue for pre-wedding Haldi ceremonies and lively family gatherings in Badlapur West.",
       capacity: "Admin configurable — Enquire for guest capacity",
       image: "assets/images/haldi-celebration.webp",
       alt: "Haldi function decor on green resort lawn at D'Souza Hill Top Resorts and Lawns Badlapur"
@@ -204,14 +204,14 @@ window.RESORT_DATA = {
       category: "Resort Overview",
       title: "D'Souza Hill Top Resorts & Lawns Highlights",
       image: "assets/images/real-resort-banner.webp",
-      alt: "D'Souza Hill Top Resorts and Lawns Badlapur East official overview"
+      alt: "D'Souza Hill Top Resorts and Lawns Badlapur West official overview"
     },
     {
       id: "gal-overview-real-5",
       category: "Resort Overview",
       title: "Your Perfect Getaway in Badlapur",
       image: "assets/images/real-resort-poster.webp",
-      alt: "D'Souza Hill Top Resorts and Lawns Badlapur East poster"
+      alt: "D'Souza Hill Top Resorts and Lawns Badlapur West poster"
     }
   ]
 };
